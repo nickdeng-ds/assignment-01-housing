@@ -6,6 +6,8 @@ The analysis compares waterfront and non-waterfront price distributions, estimat
 
 ![King County sale-price distribution by waterfront status](waterfront-prices.png)
 
+The box plot labels the two groups **Non-waterfront** and **Waterfront**. The dollar axis shows sale prices and the dots mark observations beyond the standard 1.5× interquartile-range whiskers.
+
 ![Relationship between above-ground floor area and sale price for King County homes](sale-price-and-floor-area.png)
 
 ## Reproduce
